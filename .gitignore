@@ -230,3 +230,7 @@ __marimo__/
 **/config.local.h
 .pio/
 .DS_Store
+
+# Sentinel local database
+sentinel.db
+sentinel.db-*

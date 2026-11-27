@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+  <head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Sentinel</title>
+  <style>body{font:16px system-ui;margin:2rem;max-width:50rem;color:#18212b}h1{margin-bottom:0}small{color:#65717c}table{width:100%;border-collapse:collapse;margin-top:1rem}th,td{text-align:left;padding:.65rem;border-bottom:1px solid #dde3e8}.ok{color:#087443}.no{color:#b42318}</style></head>
+  <body><h1>Sentinel</h1><p>RFID door-lock prototype dashboard</p><small id="status">Loading…</small><h2>Recent access events</h2><table><thead><tr><th>Time</th><th>Card</th><th>Result</th></tr></thead><tbody id="events"></tbody></table>
+  <script>
+    async function refresh() {
+      const response = await fetch('/api/events');
+      if (!response.ok) throw new Error('Could not load events');
+      const events = await response.json();
+      document.querySelector('#status').textContent = 'API online · ' + events.length + ' recent events';
+      const body = document.querySelector('#events');
+      body.replaceChildren();
+      if (!events.length) {
+        const cell = body.insertRow().insertCell();
+        cell.colSpan = 3;
+        cell.textContent = 'No events yet.';
+      }
+      for (const event of events) {
+        const row = body.insertRow();
+        row.insertCell().textContent = new Date(event.occurred_at).toLocaleString();
+        row.insertCell().textContent = event.uid;
+        const result = row.insertCell();
+        result.className = event.allowed ? 'ok' : 'no';
+        result.textContent = event.allowed ? 'Allowed' : 'Denied';
+      }
+    }
+    refresh().catch(() => document.querySelector('#status').textContent = 'API unavailable');
+  </script></body>
+</html>

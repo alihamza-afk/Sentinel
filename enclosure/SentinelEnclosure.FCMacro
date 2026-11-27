@@ -1,0 +1,50 @@
+"""Generate an adjustable concept enclosure for the tabletop controller."""
+
+import FreeCAD as App
+import Part
+
+# Millimetres. Replace these assumed clearances with measured dimensions.
+length, width, depth = 85.0, 55.0, 22.0
+wall, lid_thickness, lip_height, clearance = 2.0, 2.0, 3.0, 0.35
+slot_width, slot_depth = 14.0, 8.0
+
+
+def box(x, y, z, origin=(0, 0, 0)):
+    return Part.makeBox(x, y, z, App.Vector(*origin))
+
+
+doc = App.newDocument("SentinelEnclosure")
+outer_length, outer_width = length + 2 * wall, width + 2 * wall
+base_height = depth + wall
+base = box(outer_length, outer_width, base_height)
+cavity = box(length, width, depth + 1, (wall, wall, wall))
+slot = box(wall + 2, slot_width, slot_depth + 1,
+           (-1, (outer_width - slot_width) / 2, base_height - slot_depth))
+tray = doc.addObject("Part::Feature", "Base")
+tray.Shape = base.cut(cavity).cut(slot)
+
+lip_wall = 1.5
+lip_length, lip_width = length - 2 * clearance, width - 2 * clearance
+lip_x = wall + clearance
+lip_y = wall + clearance
+lip = box(lip_length, lip_width, lip_height, (lip_x, lip_y, -lip_height))
+lip_void = box(lip_length - 2 * lip_wall, lip_width - 2 * lip_wall, lip_height + 2,
+               (lip_x + lip_wall, lip_y + lip_wall, -lip_height - 1))
+lip_slot = box(wall + clearance + lip_wall + 2, slot_width, lip_height + 2,
+               (-1, (outer_width - slot_width) / 2, -lip_height - 1))
+lid = doc.addObject("Part::Feature", "Lid")
+lid.Shape = box(outer_length, outer_width, lid_thickness).fuse(
+    lip.cut(lip_void).cut(lip_slot)
+).removeSplitter()
+lid.Placement.Base = App.Vector(0, outer_width + 10, lip_height)
+
+doc.recompute()
+for component in (tray, lid):
+    if not component.Shape.isValid() or len(component.Shape.Solids) != 1:
+        raise ValueError(f"Invalid solid for {component.Name}")
+
+if App.GuiUp:
+    import FreeCADGui as Gui
+
+    Gui.activeDocument().activeView().viewAxonometric()
+    Gui.activeDocument().activeView().fitAll()

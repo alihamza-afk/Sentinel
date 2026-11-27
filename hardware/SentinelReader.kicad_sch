@@ -1,0 +1,370 @@
+(kicad_sch (version 20250114) (generator eeschema)
+  (uuid "10000000-0000-4000-8000-000000000001")
+  (paper "A4")
+  (title_block (title "Sentinel RC522 bench harness") (rev "Concept"))
+  (lib_symbols
+    (symbol "Connector_Generic:Conn_01x08"
+		(pin_names
+			(offset 1.016)
+			(hide yes)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "J"
+			(at 0 10.16 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Conn_01x08"
+			(at 0 -12.7 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Generic connector, single row, 01x08, script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_keywords" "connector"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_fp_filters" "Connector*:*_1x??_*"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "Conn_01x08_1_1"
+			(rectangle
+				(start -1.27 8.89)
+				(end 1.27 -11.43)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type background)
+				)
+			)
+			(rectangle
+				(start -1.27 7.747)
+				(end 0 7.493)
+				(stroke
+					(width 0.1524)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(rectangle
+				(start -1.27 5.207)
+				(end 0 4.953)
+				(stroke
+					(width 0.1524)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(rectangle
+				(start -1.27 2.667)
+				(end 0 2.413)
+				(stroke
+					(width 0.1524)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(rectangle
+				(start -1.27 0.127)
+				(end 0 -0.127)
+				(stroke
+					(width 0.1524)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(rectangle
+				(start -1.27 -2.413)
+				(end 0 -2.667)
+				(stroke
+					(width 0.1524)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(rectangle
+				(start -1.27 -4.953)
+				(end 0 -5.207)
+				(stroke
+					(width 0.1524)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(rectangle
+				(start -1.27 -7.493)
+				(end 0 -7.747)
+				(stroke
+					(width 0.1524)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(rectangle
+				(start -1.27 -10.033)
+				(end 0 -10.287)
+				(stroke
+					(width 0.1524)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(pin passive line
+				(at -5.08 7.62 0)
+				(length 3.81)
+				(name "Pin_1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at -5.08 5.08 0)
+				(length 3.81)
+				(name "Pin_2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at -5.08 2.54 0)
+				(length 3.81)
+				(name "Pin_3"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "3"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at -5.08 0 0)
+				(length 3.81)
+				(name "Pin_4"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "4"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at -5.08 -2.54 0)
+				(length 3.81)
+				(name "Pin_5"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "5"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at -5.08 -5.08 0)
+				(length 3.81)
+				(name "Pin_6"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "6"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at -5.08 -7.62 0)
+				(length 3.81)
+				(name "Pin_7"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "7"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at -5.08 -10.16 0)
+				(length 3.81)
+				(name "Pin_8"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "8"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+  )
+  (wire (pts (xy 116.84 83.82) (xy 160.02 83.82)) (stroke (width 0) (type default)) (uuid "10000000-0000-4000-8000-000000000004"))
+  (label "GPIO27_SS" (at 116.84 83.82 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "10000000-0000-4000-8000-000000000005"))
+  (wire (pts (xy 116.84 86.36) (xy 160.02 86.36)) (stroke (width 0) (type default)) (uuid "10000000-0000-4000-8000-000000000006"))
+  (label "GPIO18_SCK" (at 116.84 86.36 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "10000000-0000-4000-8000-000000000007"))
+  (wire (pts (xy 116.84 88.90) (xy 160.02 88.90)) (stroke (width 0) (type default)) (uuid "10000000-0000-4000-8000-000000000008"))
+  (label "GPIO23_MOSI" (at 116.84 88.90 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "10000000-0000-4000-8000-000000000009"))
+  (wire (pts (xy 116.84 91.44) (xy 160.02 91.44)) (stroke (width 0) (type default)) (uuid "10000000-0000-4000-8000-000000000010"))
+  (label "GPIO19_MISO" (at 116.84 91.44 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "10000000-0000-4000-8000-000000000011"))
+  (no_connect (at 116.84 93.98) (uuid "10000000-0000-4000-8000-000000000012"))
+  (no_connect (at 160.02 93.98) (uuid "10000000-0000-4000-8000-000000000013"))
+  (wire (pts (xy 116.84 96.52) (xy 160.02 96.52)) (stroke (width 0) (type default)) (uuid "10000000-0000-4000-8000-000000000014"))
+  (label "GND" (at 116.84 96.52 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "10000000-0000-4000-8000-000000000015"))
+  (wire (pts (xy 116.84 99.06) (xy 160.02 99.06)) (stroke (width 0) (type default)) (uuid "10000000-0000-4000-8000-000000000016"))
+  (label "GPIO26_RST" (at 116.84 99.06 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "10000000-0000-4000-8000-000000000017"))
+  (wire (pts (xy 116.84 101.60) (xy 160.02 101.60)) (stroke (width 0) (type default)) (uuid "10000000-0000-4000-8000-000000000018"))
+  (label "3V3" (at 116.84 101.60 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "10000000-0000-4000-8000-000000000019"))
+  (text "RC522 uses 3.3 V. IRQ is intentionally disconnected."
+    (at 138.43 111.76 0) (effects (font (size 1.27 1.27))) (uuid "10000000-0000-4000-8000-000000000020"))
+  (symbol (lib_id "Connector_Generic:Conn_01x08") (at 111.76 91.44 0) (mirror y) (unit 1)
+    (in_bom yes) (on_board yes) (dnp no) (uuid "10000000-0000-4000-8000-000000000002")
+    (property "Reference" "J1" (at 111.76 78.74 0) (effects (font (size 1.27 1.27))))
+    (property "Value" "ESP32 harness" (at 111.76 81.28 0) (effects (font (size 1.27 1.27))))
+    (instances (project "SentinelReader" (path "/10000000-0000-4000-8000-000000000001" (reference "J1") (unit 1))))
+  )
+  (symbol (lib_id "Connector_Generic:Conn_01x08") (at 165.1 91.44 0)  (unit 1)
+    (in_bom yes) (on_board yes) (dnp no) (uuid "10000000-0000-4000-8000-000000000003")
+    (property "Reference" "J2" (at 165.1 78.74 0) (effects (font (size 1.27 1.27))))
+    (property "Value" "RC522 module" (at 165.1 81.28 0) (effects (font (size 1.27 1.27))))
+    (instances (project "SentinelReader" (path "/10000000-0000-4000-8000-000000000001" (reference "J2") (unit 1))))
+  )
+  (sheet_instances (path "/" (page "1")))
+)

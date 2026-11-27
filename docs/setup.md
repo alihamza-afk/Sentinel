@@ -1,3 +1,5 @@
 # Local development setup
 
-Clone the existing repository: `git clone https://github.com/alihamza-afk/Sentinel.git`. Open the Sentinel folder in VS Code. Install recommended extensions as needed. Check Hackatime after genuine editing activity and link the project in Forge. Never commit API keys or Wi-Fi passwords. Firmware tooling will be selected after confirming the board. The repository currently contains planning documents, not tested firmware.
+Open the Sentinel repository folder in VS Code. Check Hackatime after your own editing activity and link the project in Forge. Never commit API keys or Wi-Fi passwords.
+
+Use the [firmware guide](../firmware/README.md) for the Arduino sketch and first reader test. The [backend guide](../backend/README.md) describes how to start the local API and dashboard.
