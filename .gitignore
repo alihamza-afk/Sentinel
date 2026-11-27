@@ -221,3 +221,12 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Sentinel local credentials and build outputs
+.env
+.env.*
+!.env.example
+**/secrets.h
+**/config.local.h
+.pio/
+.DS_Store
