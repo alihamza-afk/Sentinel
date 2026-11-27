@@ -1,0 +1,15 @@
+Component,Quantity,Estimated INR,Notes
+ESP32 DevKit WROOM-32,1,450,Verify board pinout
+RC522 with cards,1,150,3.3V only
+SG90 servo,1,150,Miniature door only
+SSD1306 I2C OLED,1,220,3.3V compatible
+Reed switch,1,100,Verify contact polarity
+Buzzer module,1,50,3.3V compatible input
+LEDs and resistors,1,50,330 ohm resistors
+Push buttons,2,30,Estimated pair cost
+Breadboard and wires,1,250,
+5V 2A regulated supply,1,300,Servo supply
+Capacitor,1,40,470-1000 uF verify polarity
+Custom PCB,1,650,After prototype validation
+Enclosure,1,500,After measurements
+Miniature door,1,400,
